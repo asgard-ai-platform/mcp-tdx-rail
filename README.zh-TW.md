@@ -26,7 +26,7 @@
 ### 安裝
 
 ```bash
-pip install git+https://github.com/asgard-ai-platform/mcp-tdx-rail.git
+pip install mcp-tdx-rail
 ```
 
 或 clone 後在本機安裝：
@@ -74,7 +74,7 @@ claude mcp add --transport stdio tdx-rail -e TDX_CLIENT_ID=your_client_id -e TDX
   "mcpServers": {
     "tdx-rail": {
       "command": "uvx",
-      "args": ["--from", "git+https://github.com/asgard-ai-platform/mcp-tdx-rail.git", "mcp-tdx-rail"],
+      "args": ["mcp-tdx-rail"],
       "env": {
         "TDX_CLIENT_ID": "your_client_id",
         "TDX_CLIENT_SECRET": "your_client_secret"
